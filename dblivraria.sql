@@ -11,7 +11,7 @@ CREATE TABLE IF NOT EXISTS usuarios (
   senha VARCHAR(100) NOT NULL
 );
 
--- Inserção de usuários de exemplo
+-- Inserção de usuários de exemplo ---------
 INSERT INTO usuarios (nome, email, senha) VALUES
 ('Vitor Lima', 'vitor.lima@email.com', '1234'),
 ('Pedro Campos', 'pedro.campos@email.com', 'abcd'),
